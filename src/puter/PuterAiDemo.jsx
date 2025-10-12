@@ -4,13 +4,10 @@ import {
   Play,
   RotateCcw,
   CheckCircle,
-  ArrowLeft,
-  DiffIcon,
-  Check,
+  ArrowLeft
 } from "lucide-react";
 import CodeMirror from "@uiw/react-codemirror";
 import { java } from "@codemirror/lang-java";
-import { javascript } from "@codemirror/lang-javascript";
 import { dracula } from "@uiw/codemirror-theme-dracula";
 
 export default function PuterAiDemo() {
