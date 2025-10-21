@@ -1,16 +1,7 @@
 import { useState, useEffect } from "react";
-import {
-  Code,
-  Play,
-  RotateCcw,
-  CheckCircle,
-  ArrowLeft,
-  DiffIcon,
-  Check,
-} from "lucide-react";
+import { Code, Play, RotateCcw, CheckCircle, ArrowLeft } from "lucide-react";
 import CodeMirror from "@uiw/react-codemirror";
 import { java } from "@codemirror/lang-java";
-import { javascript } from "@codemirror/lang-javascript";
 import { dracula } from "@uiw/codemirror-theme-dracula";
 
 export default function PuterAiDemo() {
@@ -262,7 +253,7 @@ export default function PuterAiDemo() {
             >
               <div
                 className="flex flex-wrap gap-3
-                              justify-center items-center
+                              justify-center-safe items-center
                               "
               >
                 <button
@@ -319,7 +310,7 @@ export default function PuterAiDemo() {
                                       w-47
                                       "
                 >
-                  <ArrowLeft className="w-5 h-5" />
+                  <ArrowLeft className="w-5 h-5 justify-center text-center items-center" />
                   Go back
                 </button>
               </div>
@@ -329,7 +320,7 @@ export default function PuterAiDemo() {
                   <button
                     key={level}
                     onClick={() => handleDificultySelect(level)}
-                    className={`px-4 py-3 rounded-full font-semibold transition-colors duration-200 cursor-pointer
+                    className={`px-4 py-3 rounded-full font-semibold w-37 transition-colors duration-200 cursor-pointer
                                             ${
                                               difficulty === level
                                                 ? "bg-blue-500 text-white shadow-md"
@@ -366,10 +357,10 @@ export default function PuterAiDemo() {
                                             : "text-blue-400"
                                       }
                                       `}
-                                      />
-                                      <div className="flex-1 text-gray-200 whitespace-pre-wrap leading-relaxed">
-                                          {feedback}
-                                      </div>
+                  />
+                  <div className="flex-1 text-gray-200 whitespace-pre-wrap leading-relaxed">
+                    {feedback}
+                  </div>
                 </div>
               </div>
             )}
