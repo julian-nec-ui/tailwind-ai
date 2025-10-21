@@ -1,5 +1,13 @@
 import { useState, useEffect } from "react";
-import { Code, Play, RotateCcw, CheckCircle, ArrowLeft } from "lucide-react";
+
+import {
+  Code,
+  Play,
+  RotateCcw,
+  CheckCircle,
+  ArrowLeft
+} from "lucide-react";
+
 import CodeMirror from "@uiw/react-codemirror";
 import { java } from "@codemirror/lang-java";
 import { dracula } from "@uiw/codemirror-theme-dracula";
